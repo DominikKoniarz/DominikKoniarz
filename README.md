@@ -1,6 +1,8 @@
 # Hi, I'm Dominik!
 
-I'm a passionate Full Stack Developer, mainly focused on the TypeScript ecosystem. </br> I enjoy building stuff.
+I'm a passionate Full Stack Developer, mainly focused on the TypeScript ecosystem. </br> 
+Learning 🦀 Rust.</br>
+I enjoy building stuff.
 
 
 <!-- ### :handshake: Realizations:
